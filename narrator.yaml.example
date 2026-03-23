@@ -1,0 +1,38 @@
+# Narrator Configuration
+# Copy this file to narrator.yaml and customize for your setup.
+# Secrets use ${ENV_VAR} syntax - set them in your environment, not here.
+
+input:
+  dir: ~/meetings/inbox           # Where transcript files land
+  formats: [txt, vtt, json]       # Accepted file types
+  after_processing: move           # "move", "delete", or "keep"
+  processed_dir: ~/meetings/done   # Where to move processed files (if move)
+
+output:
+  adapter: local                   # "local" or "custom"
+  dir: ~/meetings/narratives       # Where finished documents go
+  filename_format: "{date}-{topic}"
+  frontmatter: true                # Include YAML frontmatter in output
+
+llm:
+  provider: openai                 # "openai" or "ollama"
+  model: gpt-4.1-mini             # Default model for all pipeline passes
+  api_key: ${OPENAI_API_KEY}       # Set OPENAI_API_KEY in your environment
+  # base_url: http://localhost:11434/v1  # Uncomment for Ollama
+
+  # Per-pass model overrides (optional)
+  # passes:
+  #   structure: null
+  #   speaker_id: gpt-4.1          # Use a heavier model for speaker identification
+  #   narrative: null
+
+  # Reasoning model support (optional)
+  # reasoning:
+  #   enabled: true
+  #   model: o3-mini
+  #   effort: medium               # low, medium, high
+  #   passes: [speaker_id]         # Which passes use reasoning when enabled
+
+dashboard:
+  port: 8000
+  host: 127.0.0.1
