@@ -1,0 +1,64 @@
+<!-- Settings Tab -->
+<form id="settings-form" class="settings-form">
+  <div class="settings-section card">
+    <h3 class="settings-section-title">Input</h3>
+    <div class="form-group">
+      <label for="setting-input-dir">Directory</label>
+      <input type="text" id="setting-input-dir" name="input.dir" class="form-input" placeholder="./inbox">
+    </div>
+    <div class="form-group">
+      <label for="setting-input-formats">Formats</label>
+      <input type="text" id="setting-input-formats" name="input.formats" class="form-input" placeholder="txt, vtt, json">
+    </div>
+    <div class="form-group">
+      <label for="setting-input-after">After Processing</label>
+      <select id="setting-input-after" name="input.after_processing" class="form-input">
+        <option value="keep">Keep</option>
+        <option value="move">Move</option>
+        <option value="delete">Delete</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="settings-section card">
+    <h3 class="settings-section-title">Output</h3>
+    <div class="form-group">
+      <label for="setting-output-dir">Directory</label>
+      <input type="text" id="setting-output-dir" name="output.dir" class="form-input" placeholder="./output">
+    </div>
+    <div class="form-group">
+      <label for="setting-output-frontmatter">Frontmatter</label>
+      <select id="setting-output-frontmatter" name="output.frontmatter" class="form-input">
+        <option value="true">Enabled</option>
+        <option value="false">Disabled</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="settings-section card">
+    <h3 class="settings-section-title">LLM</h3>
+    <div class="form-group">
+      <label for="setting-llm-provider">Provider</label>
+      <select id="setting-llm-provider" name="llm.provider" class="form-input">
+        <option value="openai">OpenAI</option>
+        <option value="ollama">Ollama</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="setting-llm-model">Model</label>
+      <input type="text" id="setting-llm-model" name="llm.model" class="form-input" placeholder="gpt-4.1-mini">
+    </div>
+  </div>
+
+  <div class="settings-section card">
+    <h3 class="settings-section-title">Dashboard</h3>
+    <div class="form-group">
+      <label for="setting-dashboard-port">Port</label>
+      <input type="number" id="setting-dashboard-port" name="dashboard.port" class="form-input" placeholder="8000">
+    </div>
+  </div>
+
+  <div class="settings-actions">
+    <button type="submit" class="btn btn-primary">Save Settings</button>
+  </div>
+</form>

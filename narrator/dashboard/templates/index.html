@@ -1,5 +1,28 @@
-<!DOCTYPE html>
-<html>
-<head><title>Narrator</title></head>
-<body><h1>Narrator Dashboard</h1><p>Coming soon.</p></body>
-</html>
+{% extends "base.html" %}
+
+{% block title %}Narrator Dashboard{% endblock %}
+
+{% block content %}
+<div class="tabs">
+  <button class="tab active" data-tab="process">Process</button>
+  <button class="tab" data-tab="history">History</button>
+  <button class="tab" data-tab="settings">Settings</button>
+</div>
+
+<div class="tab-panels">
+  <!-- Process Tab -->
+  <div class="tab-panel active" id="panel-process">
+    {% include "partials/process.html" %}
+  </div>
+
+  <!-- History Tab -->
+  <div class="tab-panel" id="panel-history">
+    {% include "partials/history.html" %}
+  </div>
+
+  <!-- Settings Tab -->
+  <div class="tab-panel" id="panel-settings">
+    {% include "partials/settings.html" %}
+  </div>
+</div>
+{% endblock %}

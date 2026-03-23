@@ -1,0 +1,32 @@
+<!-- History Tab -->
+<div class="card">
+  <div class="history-header">
+    <h2 class="section-title">Processing History</h2>
+  </div>
+
+  <div id="history-table-container">
+    <table class="history-table" id="history-table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Files</th>
+          <th>Status</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody id="history-body">
+      </tbody>
+    </table>
+  </div>
+
+  <div id="history-empty" class="empty-state">
+    <div class="empty-icon">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="10"/>
+        <polyline points="12 6 12 12 16 14"/>
+      </svg>
+    </div>
+    <p class="empty-text">No processing history yet</p>
+    <p class="empty-subtext">Processed files will appear here</p>
+  </div>
+</div>

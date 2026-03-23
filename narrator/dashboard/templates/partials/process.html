@@ -1,0 +1,45 @@
+<!-- Process Tab: Idle State -->
+<div id="process-idle">
+  <div class="process-header">
+    <div class="model-info">
+      <span class="model-label">Model:</span>
+      <span class="model-value">{{ provider }} / {{ model }}</span>
+    </div>
+  </div>
+
+  <div class="file-list-container card">
+    <div class="file-list-header">
+      <label class="checkbox-label select-all-label">
+        <input type="checkbox" id="select-all">
+        <span>Select All</span>
+      </label>
+      <span class="file-count" id="file-count"></span>
+    </div>
+
+    <div id="file-list" class="file-list">
+      <div class="loading-placeholder">Loading files...</div>
+    </div>
+  </div>
+
+  <div class="process-actions">
+    <button id="btn-process" class="btn btn-primary" disabled>
+      Process Selected
+    </button>
+  </div>
+</div>
+
+<!-- Process Tab: Running State -->
+<div id="process-running" class="hidden">
+  <div class="process-header">
+    <div class="model-info">
+      <span class="model-label">Model:</span>
+      <span class="model-value">{{ provider }} / {{ model }}</span>
+    </div>
+  </div>
+
+  <div id="progress-cards" class="progress-cards"></div>
+
+  <div class="process-actions">
+    <button id="btn-cancel" class="btn btn-secondary">Cancel</button>
+  </div>
+</div>
