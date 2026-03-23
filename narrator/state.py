@@ -43,6 +43,7 @@ class StateDB:
 
     async def initialize(self) -> None:
         """Create the processed_files table if it does not already exist."""
+        self._db_path.parent.mkdir(parents=True, exist_ok=True)
         async with aiosqlite.connect(self._db_path) as conn:
             await conn.execute(_CREATE_TABLE)
             await conn.commit()
