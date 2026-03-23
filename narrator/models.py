@@ -18,7 +18,7 @@ class Participant(BaseModel):
     model_config = ConfigDict(extra="ignore")
 
     name: str
-    email: str
+    email: str = ""
 
 
 class ActionItem(BaseModel):
@@ -147,7 +147,7 @@ class MeetingMetadata(BaseModel):
     session_id: str
     title: str
     start_time: datetime
-    end_time: datetime
+    end_time: datetime | None = None
     owner_name: str | None = None
     owner_email: str | None = None
     report_url: str | None = None
